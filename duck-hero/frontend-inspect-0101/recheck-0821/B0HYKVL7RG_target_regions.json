@@ -1,0 +1,21 @@
+{
+ "ts": "08:23:21",
+ "asin": "B0HYKVL7RG",
+ "ap_h": 4234,
+ "bs_h": 670,
+ "ap_mods": 7,
+ "files": [
+  "B0HYKVL7RG_target_BS.jpg",
+  "B0HYKVL7RG_target_AP1.jpg",
+  "B0HYKVL7RG_target_AP2.jpg",
+  "B0HYKVL7RG_target_AP3.jpg",
+  "B0HYKVL7RG_target_AP4.jpg",
+  "B0HYKVL7RG_target_AP5.jpg"
+ ],
+ "bs_rect": {
+  "x": 18,
+  "y": 936,
+  "w": 1389,
+  "h": 670
+ }
+}

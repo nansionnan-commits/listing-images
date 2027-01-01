@@ -1,0 +1,21 @@
+{
+ "ts": "08:23:44",
+ "asin": "B0HYBWZR7R",
+ "ap_h": 4140,
+ "bs_h": 670,
+ "ap_mods": 7,
+ "files": [
+  "B0HYBWZR7R_control062_BS.jpg",
+  "B0HYBWZR7R_control062_AP1.jpg",
+  "B0HYBWZR7R_control062_AP2.jpg",
+  "B0HYBWZR7R_control062_AP3.jpg",
+  "B0HYBWZR7R_control062_AP4.jpg",
+  "B0HYBWZR7R_control062_AP5.jpg"
+ ],
+ "bs_rect": {
+  "x": 18,
+  "y": 976,
+  "w": 1389,
+  "h": 670
+ }
+}
